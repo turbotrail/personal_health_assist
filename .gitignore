@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+/dev
+*.db
+health/reproduce_issue.py
+inspect_runner.py
+health/test_custom_ef.py
+health/test_minimal.py
+health/test_connection.py
